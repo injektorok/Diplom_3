@@ -1,0 +1,52 @@
+-------------------------------------------------------------------------------
+Test set: LoginYandexTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 103.591 s <<< FAILURE! - in LoginYandexTest
+checkLoginFromRegistrationPageTrue(LoginYandexTest)  Time elapsed: 23.485 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="Auth_link__1fOlj" href="/login"> is not clickable at point (742,685) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [0df4bc59-be3b-48bc-9fa0-f9449515c0e1, clickElement {id=21ee99f2-82b6-46d4-9fec-21a83083542b}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 17908, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (0df4bc59-be3b-48bc-9fa0-f9449515c0e1)] -> xpath: //div/p/a]
+Session ID: 0df4bc59-be3b-48bc-9fa0-f9449515c0e1
+	at LoginYandexTest.checkLoginFromRegistrationPageTrue(LoginYandexTest.java:117)
+
+checkLoginFromPasswordRecoveryPageTrue(LoginYandexTest)  Time elapsed: 7.577 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="Auth_link__1fOlj" href="/login"> is not clickable at point (723,581) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [8fca4ff8-fb68-467b-a363-4cca6f1cc23c, clickElement {id=d85c204e-1b95-46e6-9a77-20479cd24e4b}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 20980, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (8fca4ff8-fb68-467b-a363-4cca6f1cc23c)] -> xpath: .//a[text()='Войти']]
+Session ID: 8fca4ff8-fb68-467b-a363-4cca6f1cc23c
+	at LoginYandexTest.checkLoginFromPasswordRecoveryPageTrue(LoginYandexTest.java:93)
+
+checkLoginWithAccountProfileButtonTrue(LoginYandexTest)  Time elapsed: 53.778 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="AppHeader_header__link__3D_hX" href="/account"> is not clickable at point (1170,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [69cd80cc-b6b3-4895-84a0-769495c58f75, clickElement {id=f3eb4789-744c-479c-b981-5759e212f893}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 9652, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (69cd80cc-b6b3-4895-84a0-769495c58f75)] -> xpath: /html/body/div/div/header/nav/a]
+Session ID: 69cd80cc-b6b3-4895-84a0-769495c58f75
+	at LoginYandexTest.checkLoginWithAccountProfileButtonTrue(LoginYandexTest.java:67)
+
+checkLoginWithEnterAccountButtonTrue(LoginYandexTest)  Time elapsed: 18.74 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <button class="button_button__33qZ0 button_button_type_primary__1O7Bx button_button_size_large__G21Vg"> is not clickable at point (1144,440) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [a28c4a61-2ca2-4873-be7e-d4cc299fefca, clickElement {id=cbd70b3a-fac9-47d3-8015-423815bd520d}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 21092, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (a28c4a61-2ca2-4873-be7e-d4cc299fefca)] -> xpath: //section[2]/div/button]
+Session ID: a28c4a61-2ca2-4873-be7e-d4cc299fefca
+	at LoginYandexTest.checkLoginWithEnterAccountButtonTrue(LoginYandexTest.java:42)
+
