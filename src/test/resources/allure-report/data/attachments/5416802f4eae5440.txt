@@ -1,0 +1,24 @@
+-------------------------------------------------------------------------------
+Test set: TabYandexTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 2, Errors: 1, Skipped: 0, Time elapsed: 23.913 s <<< FAILURE! - in TabYandexTest
+checkBunTrue(TabYandexTest)  Time elapsed: 6.487 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <div class="tab_tab__1SPyG tab_tab_type_current__2BEPc pt-4 pr-10 pb-4 pl-10 noselect"> is not clickable at point (116,210) because another element <div> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [103d56f0-c1e6-474a-b18e-85e6e2eacae9, clickElement {id=c43adf94-c6bf-4fb2-8f9c-6c91273dd2a0}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 20524, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (103d56f0-c1e6-474a-b18e-85e6e2eacae9)] -> xpath: //main/section[1]/div[1]/div[1]]
+Session ID: 103d56f0-c1e6-474a-b18e-85e6e2eacae9
+	at TabYandexTest.checkBunTrue(TabYandexTest.java:41)
+
+checkSauceTrue(TabYandexTest)  Time elapsed: 11.393 s  <<< FAILURE!
+java.lang.AssertionError
+	at TabYandexTest.checkSauceTrue(TabYandexTest.java:31)
+
+checkFillerTrue(TabYandexTest)  Time elapsed: 6.027 s  <<< FAILURE!
+java.lang.AssertionError
+	at TabYandexTest.checkFillerTrue(TabYandexTest.java:52)
+

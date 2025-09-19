@@ -1,0 +1,52 @@
+-------------------------------------------------------------------------------
+Test set: AccountYandexTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 4, Skipped: 0, Time elapsed: 82.424 s <<< FAILURE! - in AccountYandexTest
+checkClickOnLogoButtonTrue(AccountYandexTest)  Time elapsed: 8.643 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="AppHeader_header__link__3D_hX" href="/account"> is not clickable at point (1170,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [9d39c6b1-1e07-4395-85ab-f931c3c5a596, clickElement {id=3339ece2-e714-4345-a2ad-fdce7fe4f2bc}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 18520, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (9d39c6b1-1e07-4395-85ab-f931c3c5a596)] -> xpath: /html/body/div/div/header/nav/a]
+Session ID: 9d39c6b1-1e07-4395-85ab-f931c3c5a596
+	at AccountYandexTest.checkClickOnLogoButtonTrue(AccountYandexTest.java:77)
+
+checkClickOnConstructorButtonTrue(AccountYandexTest)  Time elapsed: 57.939 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="AppHeader_header__link__3D_hX" href="/account"> is not clickable at point (1170,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [21d7c21a-852d-4aac-8340-fa6422935b59, clickElement {id=a4173349-c4ca-4024-a2f1-36e1592b7001}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 9664, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (21d7c21a-852d-4aac-8340-fa6422935b59)] -> xpath: /html/body/div/div/header/nav/a]
+Session ID: 21d7c21a-852d-4aac-8340-fa6422935b59
+	at AccountYandexTest.checkClickOnConstructorButtonTrue(AccountYandexTest.java:48)
+
+checkExitProfileTrue(AccountYandexTest)  Time elapsed: 8.478 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="AppHeader_header__link__3D_hX" href="/account"> is not clickable at point (1170,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [696bc706-88f3-4c24-bfe1-4ea71bfc7275, clickElement {id=80b2fe9d-54c4-4272-a71e-c919d80514d7}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 20432, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (696bc706-88f3-4c24-bfe1-4ea71bfc7275)] -> xpath: /html/body/div/div/header/nav/a]
+Session ID: 696bc706-88f3-4c24-bfe1-4ea71bfc7275
+	at AccountYandexTest.checkExitProfileTrue(AccountYandexTest.java:131)
+
+checkOpenAccountProfileTrue(AccountYandexTest)  Time elapsed: 7.348 s  <<< ERROR!
+org.openqa.selenium.ElementClickInterceptedException: 
+Element <a class="AppHeader_header__link__3D_hX" href="/account"> is not clickable at point (1170,44) because another element <div class="Modal_modal_overlay__x2ZCr"> obscures it
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.firefox.FirefoxDriver
+Command: [542e7acf-57a0-4687-8dc6-696acfb8f222, clickElement {id=30d767ae-401d-45d7-a5a6-37d8534aa305}]
+Capabilities {acceptInsecureCerts: true, browserName: firefox, browserVersion: 143.0, moz:accessibilityChecks: false, moz:buildID: 20250908174027, moz:geckodriverVersion: 0.36.0, moz:headless: false, moz:platformVersion: 10.0, moz:processID: 2648, moz:profile: C:\Users\SHAPST~1\AppData\L..., moz:shutdownTimeout: 60000, moz:webdriverClick: true, moz:windowless: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, userAgent: Mozilla/5.0 (Windows NT 10....}
+Element: [[FirefoxDriver: firefox on WINDOWS (542e7acf-57a0-4687-8dc6-696acfb8f222)] -> xpath: /html/body/div/div/header/nav/a]
+Session ID: 542e7acf-57a0-4687-8dc6-696acfb8f222
+	at AccountYandexTest.checkOpenAccountProfileTrue(AccountYandexTest.java:105)
+

@@ -1,0 +1,64 @@
+-------------------------------------------------------------------------------
+Test set: AccountChromeTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 8, Skipped: 0, Time elapsed: 9.69 s <<< FAILURE! - in AccountChromeTest
+checkClickOnLogoButtonTrue(AccountChromeTest)  Time elapsed: 4.315 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Response code 500. Message: session not created: This version of ChromeDriver only supports Chrome version 114
+Current browser version is 140.0.7339.186 with binary path C:\Program Files (x86)\Google\Chrome\Application\chrome.exe 
+Host info: host: 'DESKTOP-6NBFLBE', ip: '192.168.1.178'
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}], desiredCapabilities=Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}}]
+	at AccountChromeTest.setUp(AccountChromeTest.java:20)
+
+checkClickOnLogoButtonTrue(AccountChromeTest)  Time elapsed: 4.319 s  <<< ERROR!
+java.lang.NullPointerException
+	at AccountChromeTest.tearDown(AccountChromeTest.java:132)
+
+checkClickOnConstructorButtonTrue(AccountChromeTest)  Time elapsed: 1.701 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Response code 500. Message: session not created: This version of ChromeDriver only supports Chrome version 114
+Current browser version is 140.0.7339.186 with binary path C:\Program Files (x86)\Google\Chrome\Application\chrome.exe 
+Host info: host: 'DESKTOP-6NBFLBE', ip: '192.168.1.178'
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}], desiredCapabilities=Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}}]
+	at AccountChromeTest.setUp(AccountChromeTest.java:20)
+
+checkClickOnConstructorButtonTrue(AccountChromeTest)  Time elapsed: 1.702 s  <<< ERROR!
+java.lang.NullPointerException
+	at AccountChromeTest.tearDown(AccountChromeTest.java:132)
+
+checkExitProfileTrue(AccountChromeTest)  Time elapsed: 1.754 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Response code 500. Message: session not created: This version of ChromeDriver only supports Chrome version 114
+Current browser version is 140.0.7339.186 with binary path C:\Program Files (x86)\Google\Chrome\Application\chrome.exe 
+Host info: host: 'DESKTOP-6NBFLBE', ip: '192.168.1.178'
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}], desiredCapabilities=Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}}]
+	at AccountChromeTest.setUp(AccountChromeTest.java:20)
+
+checkExitProfileTrue(AccountChromeTest)  Time elapsed: 1.754 s  <<< ERROR!
+java.lang.NullPointerException
+	at AccountChromeTest.tearDown(AccountChromeTest.java:132)
+
+checkOpenAccountProfileTrue(AccountChromeTest)  Time elapsed: 1.708 s  <<< ERROR!
+org.openqa.selenium.SessionNotCreatedException: 
+Could not start a new session. Response code 500. Message: session not created: This version of ChromeDriver only supports Chrome version 114
+Current browser version is 140.0.7339.186 with binary path C:\Program Files (x86)\Google\Chrome\Application\chrome.exe 
+Host info: host: 'DESKTOP-6NBFLBE', ip: '192.168.1.178'
+Build info: version: '4.6.0', revision: '79f1c02ae20'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '11.0.24'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [null, newSession {capabilities=[Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}], desiredCapabilities=Capabilities {browserName: chrome, goog:chromeOptions: {args: [], extensions: []}}}]
+	at AccountChromeTest.setUp(AccountChromeTest.java:20)
+
+checkOpenAccountProfileTrue(AccountChromeTest)  Time elapsed: 1.709 s  <<< ERROR!
+java.lang.NullPointerException
+	at AccountChromeTest.tearDown(AccountChromeTest.java:132)
+
